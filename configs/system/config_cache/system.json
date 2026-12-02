@@ -80,12 +80,14 @@
     "datos.bne.es",
     "www.gbif.org",
     "orcid.org",
+    "viaf.org/viaf/",
     "creativecommons.org",
     "rightsstatements.org"
   ],
   "external_uri_rewrites": {
     "http://isni-url.oclc.nl/isni/": "http://isni.org/isni/",
-    "http://orcid.org/": "https://orcid.org/"
+    "http://orcid.org/": "https://orcid.org/",
+    "https://viaf.org/viaf/": "http://viaf.org/viaf/"
   },
   "validatorClass": "lux_pipeline.process.validator.Validator",
   "validate_allow_underscore_properties": true,
