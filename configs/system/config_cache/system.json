@@ -52,16 +52,6 @@
     "Event",
     "Activity"
   ],
-  "base_dir": "path-to-where-files-should-live",
-  "indexes_dir": "indexes",
-  "dumps_dir": "input",
-  "exports_dir": "output",
-  "nt_dir": "output/nt",
-  "data_dir": "files",
-  "log_dir": "logs",
-  "tests_dir": "tests",
-  "temp_dir": "temp",
-  "backup_dir": "backups",
   "path_types": {
     "reconcileDumpPath": "dumps_dir",
     "dumpFilePath": "dumps_dir",
