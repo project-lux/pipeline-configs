@@ -1,0 +1,14 @@
+{
+  "name": "google_sheets",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.sheets.SheetArtifact",
+  "files": [
+    "sameAs/google.csv",
+    "differentFrom/google.csv",
+    "xpath_fixes.json"
+  ],
+  "maxAgeDays": 30,
+  "errorAgeDays": 365,
+  "maxShrink": 0.5,
+  "sheet": null
+}
