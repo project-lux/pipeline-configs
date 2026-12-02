@@ -1,0 +1,14 @@
+{
+  "name": "record_fixes",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.stores.RecordFixes",
+  "files": [
+    "record_fixes.lmdb"
+  ],
+  "artifacts": [
+    "google_sheets"
+  ],
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
