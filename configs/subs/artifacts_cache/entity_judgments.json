@@ -1,0 +1,15 @@
+{
+  "name": "entity_judgments",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.stores.EntityJudgments",
+  "files": [
+    "entity_judgments.lmdb"
+  ],
+  "artifacts": [
+    "getty_replacement_uris",
+    "type_overrides"
+  ],
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
