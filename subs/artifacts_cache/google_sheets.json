@@ -9,6 +9,5 @@
   ],
   "maxAgeDays": 30,
   "errorAgeDays": 365,
-  "maxShrink": 0.5,
-  "sheet": null
+  "maxShrink": 0.5
 }
