@@ -2,6 +2,22 @@
   "name": "type_overrides",
   "type": "artifact",
   "generatorClass": "lux_pipeline.artifacts.languages.LanguageTypes",
-  "files": ["type_overrides.json"],
-  "maxAgeDays": 180
+  "files": [
+    "type_overrides.json"
+  ],
+  "maxAgeDays": 180,
+  "errorAgeDays": 365,
+  "maxShrink": 0.5,
+  "wikidataEndpoint": "https://query.wikidata.org/sparql",
+  "gettyEndpoint": "https://vocab.getty.edu/sparql.json",
+  "codeProperties": [
+    "P218",
+    "P219",
+    "P220"
+  ],
+  "aatRoot": "300389739",
+  "lcVocabularies": [
+    "languages"
+  ],
+  "timeout": 300
 }

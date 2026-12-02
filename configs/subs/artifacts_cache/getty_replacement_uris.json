@@ -2,6 +2,13 @@
   "name": "getty_replacement_uris",
   "type": "artifact",
   "generatorClass": "lux_pipeline.artifacts.getty.ReplacementUris",
-  "files": ["getty_replacement_uris.json"],
-  "maxAgeDays": 90
+  "files": [
+    "getty_replacement_uris.json"
+  ],
+  "maxAgeDays": 90,
+  "errorAgeDays": 365,
+  "maxShrink": 0.5,
+  "endpoint": "https://vocab.getty.edu/sparql.json",
+  "query": "SELECT ?from ?to WHERE { ?from <http://purl.org/dc/terms/isReplacedBy> ?to }",
+  "timeout": 600
 }
