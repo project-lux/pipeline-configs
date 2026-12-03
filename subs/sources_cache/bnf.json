@@ -3,7 +3,11 @@
   "type": "external",
   "namespace": "https://data.bnf.fr/ark:/12148/",
   "matches": [
-    "data.bnf.fr/ark:/12148/"
+    "data.bnf.fr/ark:/12148/",
+    "ark.bnf.fr/ark:/12148/",
+    "data.bnf.fr/fr/ark:/12148/",
+    "data.bnf.fr/en/ark:/12148/",
+    "data.bnf.fr/de/ark:/12148/"
   ],
   "fetch": "https://data.bnf.fr/ark:/12148/{identifier}",
   "wikidata_property": [

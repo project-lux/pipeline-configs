@@ -1,0 +1,29 @@
+{
+  "name": "dnb_mappings",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.pairs.NtPairs",
+  "files": [
+    "dnb/mapping-authorities-gnd-lcsh-ram_lds.nt.gz",
+    "dnb/mapping-authorities-gnd-embne_lds.nt.gz"
+  ],
+  "input_files": {
+    "records": [
+      {
+        "url": "https://data.dnb.de/opendata/mapping-authorities-gnd-lcsh-ram_lds.nt.gz",
+        "path": "dnb/mapping-authorities-gnd-lcsh-ram_lds.nt.gz"
+      },
+      {
+        "url": "https://data.dnb.de/opendata/mapping-authorities-gnd-embne_lds.nt.gz",
+        "path": "dnb/mapping-authorities-gnd-embne_lds.nt.gz"
+      }
+    ]
+  },
+  "relations": {
+    "http://www.w3.org/2004/02/skos/core#closeMatch": "sameAs",
+    "http://www.w3.org/2004/02/skos/core#exactMatch": "sameAs"
+  },
+  "note": "DNB's subject mappings, GND to LCSH and RAMEAU (MACS, once macs.nt) and GND to BNE, from DNB's open data",
+  "maxAgeDays": 180,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
