@@ -1,0 +1,15 @@
+{
+  "name": "parenthetical_places",
+  "type": "rule",
+  "ruleClass": "lux_pipeline.rules.places.ParentheticalPlace",
+  "table": "parenthetical_places",
+  "sources": [
+    "lcnaf",
+    "ils"
+  ],
+  "classes": [
+    "Place"
+  ],
+  "mode": "replace",
+  "note": "A Place named \"Name (Parent)\" is part_of Parent, from the sheet's Parenthetical Places tab (was parenthetical_places.json, read by the LCNAF and library mappers)"
+}

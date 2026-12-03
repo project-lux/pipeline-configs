@@ -1,0 +1,7 @@
+{
+    "name": "rules",
+    "type": "config",
+    "datacacheClass": "storage.cache.filesystem.FsCache",
+    "tabletype": "cache",
+    "base_dir": "../subs"
+}
