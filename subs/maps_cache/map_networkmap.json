@@ -1,6 +1,5 @@
 {
 	"name": "networkmap",
 	"type": "map",
-	"storeClass": "storage.idmap.redis.NetworkOperationMap",
-	"db": 2
+	"storeClass": "storage.idmap.postgres.NetworkOperationMap"
 }
