@@ -14,5 +14,17 @@
   "mapperClass": "sources.geonames.mapper.GnMapper",
   "dumps_dir": "geonames",
   "loaderClass": "sources.geonames.loader.GnLoader",
-  "dumpFilePath": "geonames"
+  "dumpFilePath": "geonames",
+  "input_files": {
+    "records": [
+      {
+        "url": "https://download.geonames.org/export/dump/allCountries.zip",
+        "path": "allCountries.zip"
+      },
+      {
+        "url": "https://download.geonames.org/export/dump/hierarchy.zip",
+        "path": "hierarchy.zip"
+      }
+    ]
+  }
 }
