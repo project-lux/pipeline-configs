@@ -1,0 +1,13 @@
+{
+  "name": "yul_wiki_recon",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.pairs.PairFile",
+  "relation": "sameAs",
+  "files": [
+    "sameAs/yul-wiki-recon.csv"
+  ],
+  "note": "YUL library nodes reconciled to Wikidata entities: a reconciliation run's output, made outside the pipeline",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
