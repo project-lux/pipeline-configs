@@ -56,7 +56,6 @@
     "reconcileDumpPath": "dumps_dir",
     "dumpFilePath": "dumps_dir",
     "exportPath": "exports_dir",
-    "cycleBreakPath": "data_dir",
     "reconcileDbPath": "indexes_dir",
     "inverseEquivDbPath": "indexes_dir",
     "differentDbPath": "indexes_dir",

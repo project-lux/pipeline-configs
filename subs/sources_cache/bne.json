@@ -12,7 +12,6 @@
   "merge_order": 100,
   "fetcherClass": "process.base.fetcher.Fetcher",
   "mapperClass": "sources.bne.mapper.BneMapper",
-  "cycleBreakPath": "bne_cycle_breaks.json",
   "dumps_dir": "bne",
   "input_files": {
     "records": [

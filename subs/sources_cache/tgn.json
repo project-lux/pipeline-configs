@@ -13,7 +13,6 @@
   "harvesterClass": "process.base.harvester.ASHarvester",
   "harvestProtocolClass": "sources.getty.harvester.GettyProtocol",
   "mapperClass": "sources.getty.mapper.TgnMapper",
-  "cycleBreakPath": "tgn_cycle_breaks.json",
 
   "dumps_dir": "tgn",
   "input_files": {

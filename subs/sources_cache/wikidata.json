@@ -20,7 +20,6 @@
       "path": "id_to_wikidata.lmdb"
     }
   },
-  "cycleBreakPath": "wikidata_cycle_breaks.json",
   "totalRecords": 100000000,
   "dumps_dir": "wikidata",
   "remoteDumpFile": "https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.json.bz2",
