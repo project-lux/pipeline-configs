@@ -1,15 +1,20 @@
 {
   "name": "getty_differents",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.pairs.PairFile",
-  "relation": "differentFrom",
+  "generatorClass": "lux_pipeline.artifacts.getty.DistinguishedFrom",
   "files": [
     "differentFrom/aat_different_from.csv",
     "differentFrom/tgn_different_from.csv",
     "differentFrom/ulan_different_from.csv"
   ],
-  "note": "AAT, TGN and ULAN different-from pairs (2023-03); origin unknown, the s,o header suggests a SPARQL result over Getty's data",
-  "maxAgeDays": null,
-  "errorAgeDays": null,
-  "maxShrink": 0.5
+  "predicates": {
+    "differentFrom/aat_different_from.csv": "http://vocab.getty.edu/ontology#aat2100_distinguished_from",
+    "differentFrom/tgn_different_from.csv": "http://vocab.getty.edu/ontology#tgn3001_distinguished_from",
+    "differentFrom/ulan_different_from.csv": "http://vocab.getty.edu/ontology#ulan1007_distinguished_from"
+  },
+  "maxAgeDays": 90,
+  "errorAgeDays": 365,
+  "maxShrink": 0.5,
+  "endpoint": "https://vocab.getty.edu/sparql.json",
+  "timeout": 600
 }
