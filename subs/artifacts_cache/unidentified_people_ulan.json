@@ -1,0 +1,15 @@
+{
+  "name": "unidentified_people_ulan",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.copied.UriJudgments",
+  "files": [
+    "unidentified_people_ulan.csv"
+  ],
+  "judgment": {
+    "id": null
+  },
+  "note": "ULAN's unidentified people, no one in particular: references to them are unlinked and their records dropped. Copied from data_dir until a generator asks Getty's SPARQL endpoint for them",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
