@@ -6,7 +6,10 @@
   "files": [
     "sameAs/yul-wiki-recon.csv"
   ],
-  "note": "YUL library nodes reconciled to Wikidata entities: a reconciliation run's output, made outside the pipeline",
+  "from": {
+    "sameAs/yul-wiki-recon.csv": "package:lux_pipeline.sources.yale.library/data/yul-wiki-recon.csv"
+  },
+  "note": "YUL library nodes matched to Wikidata entities by hand: human work that cannot be made again, kept in the data-pipeline codebase (lux_pipeline/sources/yale/library/data/)",
   "maxAgeDays": null,
   "errorAgeDays": null,
   "maxShrink": 0.5
