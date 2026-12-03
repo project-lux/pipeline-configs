@@ -10,7 +10,8 @@
     "yul_wiki_recon",
     "llm_matches",
     "getty_differents",
-    "wikidata_differents"
+    "wikidata_differents",
+    "wikidata_source_differents"
   ],
   "maxAgeDays": null,
   "errorAgeDays": null,
