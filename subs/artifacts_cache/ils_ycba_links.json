@@ -1,0 +1,17 @@
+{
+  "name": "ils_ycba_links",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.copied.TableFile",
+  "files": [
+    "ils-objs.csv",
+    "ils-exhs.csv"
+  ],
+  "tables": {
+    "ils-objs.csv": "ils_ycba_objects",
+    "ils-exhs.csv": "ils_ycba_exhibitions"
+  },
+  "note": "ILS bib numbers -> the YCBA objects and exhibitions about them, from YCBA, out of date; to be downloaded once YCBA gives them a stable home in S3. Copied from data_dir",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}

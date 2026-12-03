@@ -1,0 +1,15 @@
+{
+  "name": "periods_by_name",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.copied.TableFile",
+  "files": [
+    "periods_by_name.json"
+  ],
+  "tables": {
+    "periods_by_name.json": "periods_by_name"
+  },
+  "note": "LCSH period labels (lower-cased) -> the library's period records (yul:<uuid>) or a URI: made by hand, and not good; to be generated (docs/artifacts.md). Copied from data_dir",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
