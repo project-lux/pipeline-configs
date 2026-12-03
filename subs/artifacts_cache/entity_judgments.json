@@ -8,7 +8,8 @@
   "artifacts": [
     "getty_replacement_uris",
     "type_overrides",
-    "unidentified_people_ulan"
+    "unidentified_people_ulan",
+    "google_sheets"
   ],
   "maxAgeDays": null,
   "errorAgeDays": null,

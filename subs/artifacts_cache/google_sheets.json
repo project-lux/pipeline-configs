@@ -5,7 +5,8 @@
   "files": [
     "sameAs/google.csv",
     "differentFrom/google.csv",
-    "xpath_fixes.json"
+    "xpath_fixes.json",
+    "replacements.json"
   ],
   "maxAgeDays": 30,
   "errorAgeDays": 365,
