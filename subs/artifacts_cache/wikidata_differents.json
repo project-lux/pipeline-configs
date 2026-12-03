@@ -1,13 +1,20 @@
 {
   "name": "wikidata_differents",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.pairs.PairFile",
+  "generatorClass": "lux_pipeline.artifacts.pairs.SparqlPairs",
   "relation": "differentFrom",
   "files": [
-    "differentFrom/wikidata.csv"
+    "differentFrom/wikidata.csv",
+    "differentFrom/wikidata_disambiguations.csv"
   ],
-  "note": "Wikidata's own different-from pairs (P1889, and the items on each disambiguation page), written by lux build-differents --source wikidata; --load makes this artifact and the pairs store",
-  "maxAgeDays": null,
-  "errorAgeDays": null,
+  "queries": {
+    "differentFrom/wikidata.csv": "PREFIX wd: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?from ?to WHERE { ?from wdt:P1889 ?to . FILTER NOT EXISTS { ?from wdt:P31 wd:Q4167410 } FILTER(STRSTARTS(STR(?from), \"http://www.wikidata.org/entity/Q\") && STRSTARTS(STR(?to), \"http://www.wikidata.org/entity/Q\")) }",
+    "differentFrom/wikidata_disambiguations.csv": "PREFIX wd: <http://www.wikidata.org/entity/> PREFIX wdt: <http://www.wikidata.org/prop/direct/> SELECT ?from ?to WHERE { ?page wdt:P31 wd:Q4167410 ; wdt:P1889 ?from, ?to . FILTER(STR(?from) < STR(?to) && STRSTARTS(STR(?from), \"http://www.wikidata.org/entity/Q\") && STRSTARTS(STR(?to), \"http://www.wikidata.org/entity/Q\")) }"
+  },
+  "note": "Wikidata's different-from (P1889) between items; on a disambiguation page (Q4167410) the items it lists are different from each other instead, as lux build-differents read them",
+  "endpoint": "https://query-next.wikidata.org/sparql",
+  "timeout": 600,
+  "maxAgeDays": 90,
+  "errorAgeDays": 365,
   "maxShrink": 0.5
 }
