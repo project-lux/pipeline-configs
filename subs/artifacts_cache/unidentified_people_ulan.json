@@ -1,15 +1,16 @@
 {
   "name": "unidentified_people_ulan",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.copied.UriJudgments",
+  "generatorClass": "lux_pipeline.artifacts.getty.SparqlUriJudgments",
   "files": [
     "unidentified_people_ulan.csv"
   ],
+  "query": "PREFIX gvp: <http://vocab.getty.edu/ontology#> SELECT ?uri WHERE { ?uri gvp:broaderPreferred <http://vocab.getty.edu/ulan/500355043> }",
   "judgment": {
     "id": null
   },
-  "note": "ULAN's unidentified people, no one in particular: references to them are unlinked and their records dropped. Copied from data_dir until a generator asks Getty's SPARQL endpoint for them",
-  "maxAgeDays": null,
-  "errorAgeDays": null,
+  "note": "ULAN's Unidentified Named People and Firms (ulan:500355043), no one in particular: references to them are unlinked and their records dropped",
+  "maxAgeDays": 90,
+  "errorAgeDays": 365,
   "maxShrink": 0.5
 }
