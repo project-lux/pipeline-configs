@@ -11,7 +11,8 @@
     "llm_matches",
     "getty_differents",
     "wikidata_differents",
-    "wikidata_source_differents"
+    "wikidata_source_differents",
+    "dnb_mappings"
   ],
   "maxAgeDays": null,
   "errorAgeDays": null,
