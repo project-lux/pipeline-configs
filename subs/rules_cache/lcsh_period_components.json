@@ -1,0 +1,11 @@
+{
+  "name": "lcsh_period_components",
+  "type": "rule",
+  "ruleClass": "lux_pipeline.rules.periods.PeriodComponents",
+  "table": "periods_by_name",
+  "sources": [
+    "lcsh"
+  ],
+  "mode": "replace",
+  "note": "An LCSH heading's period components get the library's period records by label; a heading keeps its components only when every one resolves (was periods_by_name.json, read by the LCSH mapper)"
+}

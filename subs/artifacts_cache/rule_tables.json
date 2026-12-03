@@ -6,7 +6,9 @@
     "rule_tables.lmdb"
   ],
   "artifacts": [
-    "google_sheets"
+    "google_sheets",
+    "periods_by_name",
+    "ils_ycba_links"
   ],
   "maxAgeDays": null,
   "errorAgeDays": null,

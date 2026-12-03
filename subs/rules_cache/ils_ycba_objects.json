@@ -1,0 +1,19 @@
+{
+  "name": "ils_ycba_objects",
+  "type": "rule",
+  "ruleClass": "lux_pipeline.rules.identifiers.IdentifierLookup",
+  "table": "ils_ycba_objects",
+  "sources": [
+    "ils"
+  ],
+  "classes": [
+    "LinguisticObject",
+    "VisualItem",
+    "Set"
+  ],
+  "mode": "append",
+  "prefix": "ils:yul:",
+  "referenceType": "HumanMadeObject",
+  "property": "about",
+  "note": "A library work is about the YCBA objects YCBA's table gives its ILS number (was ils-objs.csv, read by the library mapper)"
+}
