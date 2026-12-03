@@ -1,0 +1,13 @@
+{
+  "name": "wikidata_differents",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.pairs.PairFile",
+  "relation": "differentFrom",
+  "files": [
+    "differentFrom/wikidata.csv"
+  ],
+  "note": "Wikidata's own different-from pairs (P1889, and the items on each disambiguation page), written by lux build-differents --source wikidata; --load makes this artifact and the pairs store",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}

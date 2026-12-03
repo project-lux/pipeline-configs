@@ -1,0 +1,13 @@
+{
+  "name": "llm_matches",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.pairs.PairFile",
+  "relation": "sameAs",
+  "files": [
+    "sameAs/matches-llm.csv"
+  ],
+  "note": "Library name records matched to each other by an LLM run (2025-07); the later columns are the two labels",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
