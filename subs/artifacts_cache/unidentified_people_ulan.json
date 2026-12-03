@@ -1,15 +1,16 @@
 {
   "name": "unidentified_people_ulan",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.copied.UriJudgments",
+  "generatorClass": "lux_pipeline.artifacts.getty.SparqlUriJudgments",
   "files": [
     "unidentified_people_ulan.csv"
   ],
+  "query": "PREFIX gvp: <http://vocab.getty.edu/ontology#> PREFIX ulan: <http://vocab.getty.edu/ulan/> SELECT DISTINCT ?uri WHERE { { ?uri gvp:broaderPreferred ulan:500355043 } UNION { ?uri gvp:broaderPreferred ulan:500780113 } FILTER (?uri NOT IN (ulan:500780113, ulan:500476273, ulan:500514400)) }",
   "judgment": {
     "id": null
   },
-  "note": "ULAN's unidentified people, no one in particular: references to them are unlinked and their records dropped. Copied from data_dir until a generator asks Getty's SPARQL endpoint for them",
-  "maxAgeDays": null,
-  "errorAgeDays": null,
+  "note": "ULAN's unidentified people, no one in particular: the members of Unidentified Named People and Firms (ulan:500355043) and of its Unidentified Named Non-Artists (500780113), without those group nodes, temporary holding for revision (500476273) or Arup (500514400). References to them are unlinked and their records dropped",
+  "maxAgeDays": 90,
+  "errorAgeDays": 365,
   "maxShrink": 0.5
 }
