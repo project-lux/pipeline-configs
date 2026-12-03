@@ -13,7 +13,6 @@
   "fetcherClass": "sources.wof.fetcher.WofFetcher",
   "mapperClass": "sources.wof.mapper.WofMapper",
   "dumpFilePath": "wof/latest_wof.db",
-  "cycleBreakPath": "wof_cycle_breaks.json",
   "dumps_dir": "wof",
   "input_files": {
     "records": [

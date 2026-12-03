@@ -13,7 +13,6 @@
   "fetcherClass": "sources.geonames.fetcher.GnFetcher",
   "mapperClass": "sources.geonames.mapper.GnMapper",
   "dumps_dir": "geonames",
-  "cycleBreakPath": "geonames_cycle_breaks.json",
   "loaderClass": "sources.geonames.loader.GnLoader",
   "dumpFilePath": "geonames"
 }

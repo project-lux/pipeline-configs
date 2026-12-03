@@ -18,7 +18,6 @@
   "reconcilerClass": "sources.lc.reconciler.LcnafReconciler",
   "dumpFilePath": "lcnaf/names.madsrdf.jsonld.gz",
   "externalLinksPath": "lcsh/external_links.nt",
-  "cycleBreakPath": "lcnaf_cycle_breaks.json",
   "indexes": {
     "reconcile_label": {
       "indexClass": "storage.idmap.lmdb.TabLmdb",

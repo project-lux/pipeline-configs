@@ -25,7 +25,6 @@
       "indexClass": "storage.idmap.lmdb.TabLmdb"
     }
   },
-  "cycleBreakPath": "aat_cycle_breaks.json",
   "dumps_dir": "aat",
   "input_files": {
     "export": [
