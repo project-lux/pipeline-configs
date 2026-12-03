@@ -1,0 +1,14 @@
+{
+  "name": "rule_tables",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.stores.RuleTables",
+  "files": [
+    "rule_tables.lmdb"
+  ],
+  "artifacts": [
+    "google_sheets"
+  ],
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}

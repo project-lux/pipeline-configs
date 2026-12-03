@@ -6,7 +6,8 @@
     "sameAs/google.csv",
     "differentFrom/google.csv",
     "xpath_fixes.json",
-    "replacements.json"
+    "replacements.json",
+    "parenthetical_places.json"
   ],
   "maxAgeDays": 30,
   "errorAgeDays": 365,
