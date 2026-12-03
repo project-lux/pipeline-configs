@@ -31,5 +31,13 @@
       "path": "id_to_lcsh.lmdb"
     }
   },
-  "remoteDumpFile": "https://lds-downloads.s3.amazonaws.com/authorities/subjects.madsrdf.jsonld.gz"
+  "remoteDumpFile": "https://lds-downloads.s3.amazonaws.com/authorities/subjects.madsrdf.jsonld.gz",
+  "input_files": {
+    "records": [
+      {
+        "url": "https://id.loc.gov/download/externallinks.nt.zip",
+        "path": "external_links.nt.zip"
+      }
+    ]
+  }
 }
