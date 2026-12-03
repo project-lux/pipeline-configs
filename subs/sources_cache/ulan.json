@@ -27,5 +27,153 @@
       "path": "label_to_ulan.lmdb"
     }
   },
-  "dumps_dir": "ulan"
+  "dumps_dir": "ulan",
+  "input_files": {
+    "export": [
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_0.jsonl.gz",
+        "path": "export/export_ulan_datacache_0.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_1.jsonl.gz",
+        "path": "export/export_ulan_datacache_1.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_2.jsonl.gz",
+        "path": "export/export_ulan_datacache_2.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_3.jsonl.gz",
+        "path": "export/export_ulan_datacache_3.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_4.jsonl.gz",
+        "path": "export/export_ulan_datacache_4.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_5.jsonl.gz",
+        "path": "export/export_ulan_datacache_5.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_6.jsonl.gz",
+        "path": "export/export_ulan_datacache_6.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_7.jsonl.gz",
+        "path": "export/export_ulan_datacache_7.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_8.jsonl.gz",
+        "path": "export/export_ulan_datacache_8.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_9.jsonl.gz",
+        "path": "export/export_ulan_datacache_9.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_10.jsonl.gz",
+        "path": "export/export_ulan_datacache_10.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_11.jsonl.gz",
+        "path": "export/export_ulan_datacache_11.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_12.jsonl.gz",
+        "path": "export/export_ulan_datacache_12.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_13.jsonl.gz",
+        "path": "export/export_ulan_datacache_13.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_14.jsonl.gz",
+        "path": "export/export_ulan_datacache_14.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_15.jsonl.gz",
+        "path": "export/export_ulan_datacache_15.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_16.jsonl.gz",
+        "path": "export/export_ulan_datacache_16.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_17.jsonl.gz",
+        "path": "export/export_ulan_datacache_17.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_18.jsonl.gz",
+        "path": "export/export_ulan_datacache_18.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_19.jsonl.gz",
+        "path": "export/export_ulan_datacache_19.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_20.jsonl.gz",
+        "path": "export/export_ulan_datacache_20.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_21.jsonl.gz",
+        "path": "export/export_ulan_datacache_21.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_22.jsonl.gz",
+        "path": "export/export_ulan_datacache_22.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      },
+      {
+        "url": "https://yale-lux-data.s3.amazonaws.com/sources/ulan/export_ulan_datacache_23.jsonl.gz",
+        "path": "export/export_ulan_datacache_23.jsonl.gz",
+        "type": "lines.gz/tabjson",
+        "slice": "files"
+      }
+    ]
+  }
 }
