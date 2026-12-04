@@ -1,14 +1,19 @@
 {
   "name": "periods_by_name",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.copied.TableFile",
+  "generatorClass": "lux_pipeline.artifacts.periods.PeriodsByName",
   "files": [
-    "periods_by_name.json"
+    "periods_by_name.json",
+    "sameAs/periods.csv"
   ],
-  "tables": {
-    "periods_by_name.json": "periods_by_name"
-  },
-  "note": "LCSH period labels (lower-cased) -> the library's period records (yul:<uuid>) or a URI: made by hand, and not good; to be generated (docs/artifacts.md). Copied from data_dir",
+  "sources": [
+    "ils",
+    "lcsh"
+  ],
+  "library": "ils",
+  "subjects": "lcsh",
+  "table": "periods_by_name",
+  "note": "LCSH period labels (lower-cased) -> the library's Period record with the same span (1800-1900 = 19th century), else LCSH's own period record; and same-as pairs of the records with one span, so they reconcile together. Generated from the ils and lcsh datacaches (docs/artifacts.md, Record rules, Periods)",
   "maxAgeDays": null,
   "errorAgeDays": null,
   "maxShrink": 0.5
