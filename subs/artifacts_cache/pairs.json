@@ -13,7 +13,8 @@
     "wikidata_differents",
     "wikidata_source_differents",
     "dnb_mappings",
-    "bnf_links"
+    "bnf_links",
+    "periods_by_name"
   ],
   "maxAgeDays": null,
   "errorAgeDays": null,
