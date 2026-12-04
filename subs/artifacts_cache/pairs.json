@@ -12,7 +12,8 @@
     "getty_differents",
     "wikidata_differents",
     "wikidata_source_differents",
-    "dnb_mappings"
+    "dnb_mappings",
+    "bnf_links"
   ],
   "maxAgeDays": null,
   "errorAgeDays": null,
