@@ -7,5 +7,5 @@
     "lcsh"
   ],
   "mode": "replace",
-  "note": "An LCSH heading's period components get the library's period records by label; a heading keeps its components only when every one resolves (was periods_by_name.json, read by the LCSH mapper)"
+  "note": "An LCSH heading's period components get the library's period records by label; a period the table does not know is left out on its own, and the heading keeps its other components (was periods_by_name.json, read by the LCSH mapper)"
 }
