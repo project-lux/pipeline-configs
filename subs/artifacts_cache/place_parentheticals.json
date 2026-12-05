@@ -9,13 +9,19 @@
   ],
   "sources": [
     "ils",
-    "lcnaf"
+    "lcnaf",
+    "lcsh",
+    "wikidata"
   ],
   "library": "ils",
-  "authority": "lcnaf",
+  "authorities": [
+    "lcnaf",
+    "lcsh"
+  ],
+  "wikidata": "wikidata",
   "parents_table": "parenthetical_places",
   "types_table": "parenthetical_place_types",
-  "note": "The text in the parentheses of the library's place names (Lyon (France), Kent (England : County)) -> the parent place (the one TGN place the LCNAF heading links to, else the LCNAF record; LC abbreviations via the package's place_aliases.csv) and -> a place type (the package's place_types.csv); unresolved.tsv lists the parentheticals with no parent, for the sheet's tab. Generated from the ils datacache and LCNAF's label index and datacache (docs/artifacts.md, Record rules, Parenthetical places)",
+  "note": "The text in the parentheses of the library's place names (Lyon (France), Kent (England : County)) -> the parent place and -> a place type (the package's place_types.csv). A parent is the LCNAF, else LCSH, heading (as written, via the package's place_aliases.csv, or the one heading 'X (...)'), as the one TGN place it links to, else its Wikidata items' one TGN id, else the LC record; unresolved.tsv lists the parentheticals with no parent, for the sheet's tab. Generated from the ils datacache, LCNAF's and LCSH's label indexes and datacaches, and the wikidata datacache (docs/artifacts.md, Record rules, Parenthetical places)",
   "maxAgeDays": null,
   "errorAgeDays": null,
   "maxShrink": 0.5
