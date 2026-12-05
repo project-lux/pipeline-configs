@@ -11,5 +11,5 @@
     "Place"
   ],
   "mode": "replace",
-  "note": "A Place named \"Name (Parent)\" is part_of Parent, from the sheet's Parenthetical Places tab (was parenthetical_places.json, read by the LCNAF and library mappers)"
+  "note": "A Place named \"Name (Parent)\" is part_of Parent, from the place_parentheticals artifact's parents table and the sheet's Parenthetical Places tab, whose rows win (it is after the artifact in rule_tables) (was parenthetical_places.json, read by the LCNAF and library mappers)"
 }

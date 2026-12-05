@@ -1,0 +1,15 @@
+{
+  "name": "parenthetical_place_types",
+  "type": "rule",
+  "ruleClass": "lux_pipeline.rules.places.ParentheticalPlaceType",
+  "table": "parenthetical_place_types",
+  "sources": [
+    "lcnaf",
+    "ils"
+  ],
+  "classes": [
+    "Place"
+  ],
+  "mode": "append",
+  "note": "A Place named \"Name (Province)\" or \"Name (Italy : Province)\" is classified_as that type, from the place_parentheticals artifact's types table"
+}
