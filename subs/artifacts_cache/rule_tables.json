@@ -6,6 +6,7 @@
     "rule_tables.lmdb"
   ],
   "artifacts": [
+    "place_parentheticals",
     "google_sheets",
     "periods_by_name",
     "ils_ycba_links"
