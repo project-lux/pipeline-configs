@@ -1,17 +1,29 @@
 {
   "name": "ils_ycba_links",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.copied.TableFile",
+  "generatorClass": "lux_pipeline.artifacts.copied.TableDownload",
   "files": [
     "ils-objs.csv",
     "ils-exhs.csv"
   ],
+  "input_files": {
+    "records": [
+      {
+        "url": "https://ycba-lux.s3.us-east-1.amazonaws.com/alma2entities/ils-objs-updated.csv",
+        "path": "ils-objs.csv"
+      },
+      {
+        "url": "https://ycba-lux.s3.us-east-1.amazonaws.com/alma2entities/ils-exhs-updated.csv",
+        "path": "ils-exhs.csv"
+      }
+    ]
+  },
   "tables": {
     "ils-objs.csv": "ils_ycba_objects",
     "ils-exhs.csv": "ils_ycba_exhibitions"
   },
-  "note": "ILS bib numbers -> the YCBA objects and exhibitions about them, from YCBA, out of date; to be downloaded once YCBA gives them a stable home in S3. Copied from data_dir",
-  "maxAgeDays": null,
+  "note": "ILS (Alma MMS id) -> the YCBA objects and exhibitions about that library record, from YCBA's S3 bucket",
+  "maxAgeDays": 30,
   "errorAgeDays": null,
   "maxShrink": 0.5
 }
