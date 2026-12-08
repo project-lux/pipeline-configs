@@ -19,10 +19,9 @@
     ]
   },
   "relations": {
-    "http://www.w3.org/2004/02/skos/core#closeMatch": "sameAs",
     "http://www.w3.org/2004/02/skos/core#exactMatch": "sameAs"
   },
-  "note": "DNB's subject mappings, GND to LCSH and RAMEAU (MACS, once macs.nt) and GND to BNE, from DNB's open data",
+  "note": "DNB's subject mappings, GND to LCSH and RAMEAU (MACS, once macs.nt) and GND to BNE, from DNB's open data. Only skos:exactMatch: closeMatch is not transitive, so not sameAs",
   "maxAgeDays": 180,
   "errorAgeDays": null,
   "maxShrink": 0.5
