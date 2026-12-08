@@ -25,7 +25,5 @@
   "mapperClass": "sources.yale.library.mapper.YulMapper",
   "loaderClass": "sources.yale.library.loader.YulLoader",
   "harvesterClass": "process.base.harvester.ASHarvester",
-  "downloaderClass": "sources.yale.library.downloader.S3Downloader",
-  "indexLoaderClass": "sources.yale.library.index_loader.YulIndexLoader",
-  "headingsPath": "yul_headings.lmdb"
+  "downloaderClass": "sources.yale.library.downloader.S3Downloader"
 }
