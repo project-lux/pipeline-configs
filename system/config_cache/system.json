@@ -58,8 +58,7 @@
     "exportPath": "exports_dir",
     "reconcileDbPath": "indexes_dir",
     "inverseEquivDbPath": "indexes_dir",
-    "differentDbPath": "indexes_dir",
-    "headingsPath": "indexes_dir"
+    "differentDbPath": "indexes_dir"
   },
   "other_external_matches": [
     "libris.kb.se/",
