@@ -14,24 +14,18 @@
     ]
   },
   "include": [
-    "dump_extref-gnd_close_match.nt",
-    "dump_extref-lca_close_match.nt",
-    "dump_Library of Congress Subject Headings (LCSH)_close_match.nt",
     "dump_extref-wikidata_exact_match.nt",
-    "dump_extref-datos_close_match.nt",
-    "dump_extref-geonames_close_match.nt",
     "dump_extref-geonames_exact_match.nt",
     "dump_extref-orcid_exact_match.nt"
   ],
   "relations": {
-    "http://www.w3.org/2004/02/skos/core#closeMatch": "sameAs",
     "http://www.w3.org/2004/02/skos/core#exactMatch": "sameAs"
   },
   "rewrites": {
     "^https?://(?:id\\.loc\\.gov/authorities|lccn\\.loc\\.gov)/(n[a-z]?[0-9]+)$": "http://id.loc.gov/authorities/names/\\1",
     "^https?://(?:id\\.loc\\.gov/authorities|lccn\\.loc\\.gov)/(sh[0-9]+)$": "http://id.loc.gov/authorities/subjects/\\1"
   },
-  "note": "BnF's links from its records to other authorities' (data.bnf.fr external references, N-Triples; https://api.bnf.fr/fr/node/270, Licence Ouverte): the members with a LUX source on the other side. Not VIAF (on both sides' records already; 2.6M pairs) or the French Wikipedia (canonicalize makes it en.wikipedia)",
+  "note": "BnF's links from its records to other authorities' (data.bnf.fr external references, N-Triples; https://api.bnf.fr/fr/node/270, Licence Ouverte): the members with a LUX source on the other side. Not VIAF (on both sides' records already; 2.6M pairs) or the French Wikipedia (canonicalize makes it en.wikipedia). Only skos:exactMatch: closeMatch is not transitive, and taken as sameAs its 2M near-matches chained persons, places and topics into one cluster (build 2026-12-07)",
   "maxAgeDays": 365,
   "errorAgeDays": null,
   "maxShrink": 0.5
