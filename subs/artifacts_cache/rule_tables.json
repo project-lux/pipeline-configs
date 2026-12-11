@@ -1,7 +1,7 @@
 {
   "name": "rule_tables",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.stores.RuleTables",
+  "generatorClass": "lux_pipeline.artifacts.stores.rule_tables.RuleTables",
   "files": [
     "rule_tables.lmdb"
   ],
