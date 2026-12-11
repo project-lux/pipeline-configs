@@ -1,7 +1,7 @@
 {
   "name": "pairs",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.stores.Pairs",
+  "generatorClass": "lux_pipeline.artifacts.stores.pairs.Pairs",
   "files": [
     "pairs.lmdb"
   ],

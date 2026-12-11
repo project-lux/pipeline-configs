@@ -1,7 +1,7 @@
 {
   "name": "entity_judgments",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.stores.EntityJudgments",
+  "generatorClass": "lux_pipeline.artifacts.stores.entity_judgments.EntityJudgments",
   "files": [
     "entity_judgments.lmdb"
   ],

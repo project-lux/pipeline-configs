@@ -1,7 +1,7 @@
 {
   "name": "record_fixes",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.stores.RecordFixes",
+  "generatorClass": "lux_pipeline.artifacts.stores.record_fixes.RecordFixes",
   "files": [
     "record_fixes.lmdb"
   ],
