@@ -1,7 +1,7 @@
 {
   "name": "parenthetical_place_types",
   "type": "rule",
-  "ruleClass": "lux_pipeline.rules.places.ParentheticalPlaceType",
+  "ruleClass": "lux_pipeline.artifacts.rules.places.ParentheticalPlaceType",
   "table": "parenthetical_place_types",
   "sources": [
     "lcnaf",
