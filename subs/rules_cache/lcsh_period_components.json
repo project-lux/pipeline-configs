@@ -1,7 +1,7 @@
 {
   "name": "lcsh_period_components",
   "type": "rule",
-  "ruleClass": "lux_pipeline.rules.periods.PeriodComponents",
+  "ruleClass": "lux_pipeline.artifacts.rules.periods.PeriodComponents",
   "table": "periods_by_name",
   "sources": [
     "lcsh"

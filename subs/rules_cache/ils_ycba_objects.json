@@ -1,7 +1,7 @@
 {
   "name": "ils_ycba_objects",
   "type": "rule",
-  "ruleClass": "lux_pipeline.rules.identifiers.IdentifierLookup",
+  "ruleClass": "lux_pipeline.artifacts.rules.identifiers.IdentifierLookup",
   "table": "ils_ycba_objects",
   "sources": [
     "ils"
