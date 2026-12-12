@@ -15,21 +15,13 @@
   "loaderClass": "sources.lc.loader.LcLoader",
   "indexLoaderClass": "sources.lc.index_loader.LCIndexLoader",
   "reconcilerClass": "sources.lc.reconciler.LcshReconciler",
-  "reconcileDbPath": "label_to_lcsh.lmdb",
-  "inverseEquivDbPath": "id_to_lcsh.lmdb",
   "dumpFilePath": "lcsh/subjects.madsrdf.jsonld.gz",
   "externalLinksPath": "lcsh/external_links.nt",
   "totalRecords": 450000,
   "dumps_dir": "lcsh",
   "indexes": {
-    "reconcile_label": {
-      "indexClass": "storage.idmap.lmdb.TabLmdb",
-      "path": "label_to_lcsh.lmdb"
-    },
-    "reconcile_id": {
-      "indexClass": "storage.idmap.lmdb.TabLmdb",
-      "path": "id_to_lcsh.lmdb"
-    }
+    "reconcile_label": {},
+    "reconcile_id": {}
   },
   "remoteDumpFile": "https://lds-downloads.s3.amazonaws.com/authorities/subjects.madsrdf.jsonld.gz",
   "input_files": {

@@ -19,13 +19,10 @@
   "harvesterClass": "process.base.harvester.ASHarvester",
   "harvestProtocolClass": "sources.getty.harvester.GettyProtocol",
   "mapperClass": "sources.getty.mapper.UlanMapper",
-  "indexLoaderClass": "process.base.index_loader.LmdbIndexLoader",
+  "indexLoaderClass": "process.base.index_loader.IndexLoader",
   "reconcilerClass": "sources.getty.reconciler.UlanReconciler",
   "indexes": {
-    "reconcile_label": {
-      "indexClass": "storage.idmap.lmdb.TabLmdb",
-      "path": "label_to_ulan.lmdb"
-    }
+    "reconcile_label": {}
   },
   "dumps_dir": "ulan",
   "input_files": {

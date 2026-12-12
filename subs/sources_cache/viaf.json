@@ -17,12 +17,8 @@
   "indexLoaderClass": "sources.oclc.index_loader.ViafIndexLoader",
   "reconcilerClass": "sources.oclc.reconciler.ViafReconciler",
   "indexes": {
-    "reconcile_id": {
-      "indexClass": "storage.idmap.lmdb.TabLmdb",
-      "path": "id_to_viaf.lmdb"
-    }
+    "reconcile_id": {}
   },
-  "reconcileDumpPath": "viaf/viaf-links.txt.gz",
   "dumpFilePath": "viaf/viaf-clusters.xml.gz",
   "dumps_dir": "viaf",
   "downloaderClass": "sources.oclc.downloader.ViafDownloader",
