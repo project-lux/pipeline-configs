@@ -17,13 +17,10 @@
   "harvesterClass": "process.base.harvester.ASHarvester",
   "harvestProtocolClass": "sources.getty.harvester.GettyProtocol",
   "mapperClass": "sources.getty.mapper.AatMapper",
-  "indexLoaderClass": "process.base.index_loader.LmdbIndexLoader",
+  "indexLoaderClass": "process.base.index_loader.IndexLoader",
   "reconcilerClass": "sources.getty.reconciler.AatReconciler",
   "indexes": {
-    "reconcile_label": {
-      "path": "label_to_aat.lmdb",
-      "indexClass": "storage.idmap.lmdb.TabLmdb"
-    }
+    "reconcile_label": {}
   },
   "dumps_dir": "aat",
   "input_files": {

@@ -53,12 +53,8 @@
     "Activity"
   ],
   "path_types": {
-    "reconcileDumpPath": "dumps_dir",
     "dumpFilePath": "dumps_dir",
-    "exportPath": "exports_dir",
-    "reconcileDbPath": "indexes_dir",
-    "inverseEquivDbPath": "indexes_dir",
-    "differentDbPath": "indexes_dir"
+    "exportPath": "exports_dir"
   },
   "other_external_matches": [
     "libris.kb.se/",

@@ -19,14 +19,8 @@
   "dumpFilePath": "lcnaf/names.madsrdf.jsonld.gz",
   "externalLinksPath": "lcsh/external_links.nt",
   "indexes": {
-    "reconcile_label": {
-      "indexClass": "storage.idmap.lmdb.TabLmdb",
-      "path": "label_to_lcnaf.lmdb"
-    },
-    "reconcile_id": {
-      "indexClass": "storage.idmap.lmdb.TabLmdb",
-      "path": "id_to_lcnaf.lmdb"
-    }
+    "reconcile_label": {},
+    "reconcile_id": {}
   },
   "totalRecords": 11000000,
   "dumps_dir": "lcnaf",

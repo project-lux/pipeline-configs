@@ -15,10 +15,7 @@
   "reconcilerClass": "sources.wikidata.reconciler.WdReconciler",
   "downloaderClass": "process.base.downloader.BaseDownloader",
   "indexes": {
-    "reconcile_id": {
-      "indexClass": "storage.idmap.lmdb.TabLmdb",
-      "path": "id_to_wikidata.lmdb"
-    }
+    "reconcile_id": {}
   },
   "totalRecords": 100000000,
   "dumps_dir": "wikidata",
