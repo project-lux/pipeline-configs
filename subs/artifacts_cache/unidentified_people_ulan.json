@@ -1,16 +1,18 @@
 {
   "name": "unidentified_people_ulan",
   "type": "artifact",
-  "generatorClass": "lux_pipeline.artifacts.getty.SparqlUriJudgments",
+  "generatorClass": "lux_pipeline.artifacts.copied.UriJudgments",
   "files": [
     "unidentified_people_ulan.csv"
   ],
-  "query": "PREFIX gvp: <http://vocab.getty.edu/ontology#> PREFIX ulan: <http://vocab.getty.edu/ulan/> SELECT DISTINCT ?uri WHERE { { ?uri gvp:broaderPreferred ulan:500355043 } UNION { ?uri gvp:broaderPreferred ulan:500780113 } FILTER (?uri NOT IN (ulan:500780113, ulan:500476273, ulan:500514400)) }",
+  "from": {
+    "unidentified_people_ulan.csv": "package:lux_pipeline.sources.getty/data/unidentified_people_ulan.csv"
+  },
   "judgment": {
     "id": null
   },
-  "note": "ULAN's unidentified people, no one in particular: the members of Unidentified Named People and Firms (ulan:500355043) and of its Unidentified Named Non-Artists (500780113), without those group nodes, temporary holding for revision (500476273) or Arup (500514400). References to them are unlinked and their records dropped",
-  "maxAgeDays": 90,
-  "errorAgeDays": 365,
+  "note": "ULAN's unidentified people, no one in particular: the members of Unidentified Named People and Firms (ulan:500355043) and of its Unidentified Named Non-Artists (500780113), without those group nodes, temporary holding for revision (500476273) or Arup (500514400). References to them are unlinked and their records dropped. Getty's new endpoint (December 2026) has no ULAN hierarchy, so the last list (2024-07, less the group nodes) is kept in the data-pipeline codebase (lux_pipeline/sources/getty/data/); lux_pipeline.artifacts.getty.SparqlUriJudgments asks for it again once the endpoint can (the query is in docs/artifacts.md)",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
   "maxShrink": 0.5
 }

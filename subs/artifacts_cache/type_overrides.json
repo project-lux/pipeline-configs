@@ -9,15 +9,15 @@
   "errorAgeDays": 365,
   "maxShrink": 0.5,
   "wikidataEndpoint": "https://query.wikidata.org/sparql",
-  "gettyEndpoint": "https://vocab.getty.edu/sparql.json",
   "codeProperties": [
     "P218",
     "P219",
     "P220"
   ],
-  "aatRoot": "300389739",
+  "aatFrom": "package:lux_pipeline.sources.getty/data/aat_languages.csv",
   "lcVocabularies": [
     "languages"
   ],
-  "timeout": 300
+  "timeout": 300,
+  "note": "Wikidata and LC are asked; the AAT part is the AAT ids of the 2023-03 file, kept in the data-pipeline codebase (lux_pipeline/sources/getty/data/aat_languages.csv), because Getty's new endpoint (data.getty.edu/vocab/sparql, December 2026) has gaps in its AAT hierarchy and no replaced ids. Drop aatFrom (and set gettyEndpoint) to ask Getty again."
 }

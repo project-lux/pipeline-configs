@@ -15,6 +15,6 @@
   "maxAgeDays": 90,
   "errorAgeDays": 365,
   "maxShrink": 0.5,
-  "endpoint": "https://vocab.getty.edu/sparql.json",
+  "endpoint": "https://data.getty.edu/vocab/sparql",
   "timeout": 600
 }
