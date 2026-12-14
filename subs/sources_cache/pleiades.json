@@ -22,7 +22,8 @@
       {
         "url": "https://atlantides.org/downloads/pleiades/json/pleiades-places-latest.json.gz",
         "path": "pleiades-places-latest.json.gz",
-        "type": "graph.gz/raw"
+        "type": "graph.gz/raw",
+        "slice": "files"
       }
     ]
   },
