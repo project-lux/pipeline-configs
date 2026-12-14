@@ -10,5 +10,153 @@
     "fetcherClass": "process.base.fetcher.Fetcher",
     "mapperClass": "sources.gbif.mapper.GbifMapper",
 
-    "dumps_dir": "gbif"
+    "dumps_dir": "gbif",
+    "input_files": {
+        "export": [
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_0.tabjson.gz",
+                "path": "export_gbif_datacache_0.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_1.tabjson.gz",
+                "path": "export_gbif_datacache_1.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_2.tabjson.gz",
+                "path": "export_gbif_datacache_2.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_3.tabjson.gz",
+                "path": "export_gbif_datacache_3.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_4.tabjson.gz",
+                "path": "export_gbif_datacache_4.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_5.tabjson.gz",
+                "path": "export_gbif_datacache_5.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_6.tabjson.gz",
+                "path": "export_gbif_datacache_6.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_7.tabjson.gz",
+                "path": "export_gbif_datacache_7.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_8.tabjson.gz",
+                "path": "export_gbif_datacache_8.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_9.tabjson.gz",
+                "path": "export_gbif_datacache_9.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_10.tabjson.gz",
+                "path": "export_gbif_datacache_10.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_11.tabjson.gz",
+                "path": "export_gbif_datacache_11.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_12.tabjson.gz",
+                "path": "export_gbif_datacache_12.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_13.tabjson.gz",
+                "path": "export_gbif_datacache_13.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_14.tabjson.gz",
+                "path": "export_gbif_datacache_14.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_15.tabjson.gz",
+                "path": "export_gbif_datacache_15.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_16.tabjson.gz",
+                "path": "export_gbif_datacache_16.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_17.tabjson.gz",
+                "path": "export_gbif_datacache_17.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_18.tabjson.gz",
+                "path": "export_gbif_datacache_18.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_19.tabjson.gz",
+                "path": "export_gbif_datacache_19.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_20.tabjson.gz",
+                "path": "export_gbif_datacache_20.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_21.tabjson.gz",
+                "path": "export_gbif_datacache_21.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_22.tabjson.gz",
+                "path": "export_gbif_datacache_22.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            },
+            {
+                "url": "https://yale-lux-data.s3.amazonaws.com/sources/gbif/export_gbif_datacache_23.tabjson.gz",
+                "path": "export_gbif_datacache_23.tabjson.gz",
+                "type": "lines.gz/tabjson",
+                "slice": "files"
+            }
+        ]
+    }
 }
