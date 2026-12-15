@@ -11,7 +11,7 @@
   "mapperClass": "sources.yale.ipch.mapper.IpchMapper",
   "loaderClass": "sources.yale.ipch.loader.IpchLoader",
   "harvesterClass": "process.base.harvester.ASHarvester",
-  "totalRecords": 8500,
+  "totalRecords": 8848,
   "dumps_dir": "ipch",
   "input_files": {
     "records": [
