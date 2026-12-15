@@ -14,7 +14,7 @@
     "P245"
   ],
   "merge_order": 11,
-  "totalRecords": 100000,
+  "totalRecords": 408597,
   "loaderClass": "process.base.loader.Loader",
   "harvesterClass": "process.base.harvester.ASHarvester",
   "harvestProtocolClass": "sources.getty.harvester.GettyProtocol",

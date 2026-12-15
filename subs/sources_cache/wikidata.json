@@ -16,7 +16,7 @@
   "indexes": {
     "reconcile_id": {}
   },
-  "totalRecords": 100000000,
+  "totalRecords": 112337864,
   "dumps_dir": "wikidata",
   "remoteDumpFile": "https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.json.gz",
   "dumpFilePath": "wikidata/latest-all.json.gz"

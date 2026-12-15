@@ -16,6 +16,6 @@
   "loaderClass": "sources.yale.yuag.loader.YuagLoader",
   "harvesterClass": "process.base.harvester.ASHarvester",
   "fetcherClass": "process.base.fetcher.Fetcher",
-  "totalRecords": 450000,
+  "totalRecords": 476454,
   "dumpFileType": "zip/json"
 }

@@ -12,6 +12,6 @@
   "loaderClass": "sources.yale.pmc.loader.PmcLoader",
   "harvesterClass": "process.base.harvester.ASHarvester",
   "dumpFilePath": "pmc/pmc-export.tgz",
-  "totalRecords": 185000,
+  "totalRecords": 188192,
   "dumpFileType": "tar.gz/json"
 }

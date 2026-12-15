@@ -13,7 +13,7 @@
   "mapperClass": "sources.yale.ycba.mapper.YcbaMapper",
   "loaderClass": "sources.yale.ycba.loader.YcbaLoader",
   "harvesterClass": "process.base.harvester.ASHarvester",
-  "totalRecords": 197711,
+  "totalRecords": 142812,
   "dumps_dir": "ycba",
   "input_files": {
     "records": [
