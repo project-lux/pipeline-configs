@@ -1,6 +1,7 @@
 {
   "name": "pleiades",
   "type": "external",
+  "disabled": true,
   "namespace": "https://pleiades.stoa.org/places/",
   "matches": [
     "pleiades.stoa.org/places/"
