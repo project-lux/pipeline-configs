@@ -17,7 +17,7 @@
   "reconcilerClass": "sources.lc.reconciler.LcshReconciler",
   "dumpFilePath": "lcsh/subjects.madsrdf.jsonld.gz",
   "externalLinksPath": "lcsh/external_links.nt",
-  "totalRecords": 476142,
+  "totalRecords": 476145,
   "dumps_dir": "lcsh",
   "indexes": {
     "reconcile_label": {},

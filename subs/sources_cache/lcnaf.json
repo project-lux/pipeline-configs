@@ -22,7 +22,7 @@
     "reconcile_label": {},
     "reconcile_id": {}
   },
-  "totalRecords": 12167297,
+  "totalRecords": 12201290,
   "dumps_dir": "lcnaf",
   "remoteDumpFile": "https://lds-downloads.s3.amazonaws.com/authorities/names.madsrdf.jsonld.gz"
 }

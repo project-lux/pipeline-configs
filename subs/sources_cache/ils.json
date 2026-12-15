@@ -21,7 +21,7 @@
       }
     ]
   },
-  "totalRecords": 40418422,
+  "totalRecords": 40407072,
   "mapperClass": "sources.yale.library.mapper.YulMapper",
   "loaderClass": "sources.yale.library.loader.YulLoader",
   "harvesterClass": "process.base.harvester.ASHarvester",
