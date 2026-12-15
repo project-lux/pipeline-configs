@@ -9,7 +9,7 @@
     "mapperClass": "sources.wikimedia.mapper.WmMapper",
     "loaderClass": "sources.wikimedia.loader.WmLoader",
     "image_extensions": ["jpg", "jpeg", "png", "gif", "webp", "svg"],
-    "totalRecords": 43000000,
+    "totalRecords": 81702835,
     "dumps_dir": "wikimedia",
     "input_files": {
         "records": [{"path": "commonswiki", "type": "dir/mediawiki.bz2/raw", "slice": "files",
