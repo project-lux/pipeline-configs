@@ -1,0 +1,19 @@
+{
+  "name": "ai_links",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.ai.AiResults",
+  "chai": "LUX_CHAI_DSN",
+  "task": "links",
+  "versions": [
+    1
+  ],
+  "valueSchema": null,
+  "processorClass": "lux_pipeline.artifacts.ai_links.Links",
+  "minConfidence": null,
+  "files": [
+    "ai_links.lmdb"
+  ],
+  "maxAgeDays": 365,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}
