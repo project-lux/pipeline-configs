@@ -8,7 +8,7 @@
   "artifacts": [
     "google_sheets",
     "yul_wiki_recon",
-    "llm_matches",
+    "ai_links",
     "getty_differents",
     "wikidata_differents",
     "wikidata_source_differents",
