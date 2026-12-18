@@ -1,0 +1,9 @@
+{
+  "name": "idmap_backup",
+  "type": "upload",
+  "uploaderClass": "lux_pipeline.process.base.uploader.IdmapBackupUploader",
+  "dest": "s3://yale-lux-data/backup/{machine}/idmap/",
+  "after": "identify",
+  "required": true,
+  "note": "The identity map, off the machine after every identify: losing it changes every published URI. lux build refuses to start while it is behind (--force)."
+}
