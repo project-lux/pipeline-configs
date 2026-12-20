@@ -2,6 +2,10 @@
 	"name": "idmap",
 	"type": "map",
 	"storeClass": "storage.idmap.postgres.IdMap",
+	"keepMissing": [
+		"gbif",
+		"https://images.peabody.yale.edu/data/"
+	],
 	"prefix_map_out": {
 		"yuid": "https://lux.collections.yale.edu/data/"
 	}
