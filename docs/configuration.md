@@ -853,6 +853,14 @@ below `dest`. Required `from` (a directory setting: `exports_dir`,
 it), `include` and `exclude` (globs on the name or path). Hidden files
 and partial files are never sent.
 
+The records: `nt_export` (the N-Triples in `nt_dir`: the discovery
+QLever's `lux export --type nt` files and the reference graph's `--type
+refs`) and `lmdb_export` (the distribution stores' `data.mdb` under each
+`<name>.lmdb/` in `distribution_dir`), both to
+`s3://yale-lux-data/exports/{machine}/{date}/...`; neither export is a
+build phase's output, so each is run by hand after its export (`lux
+upload --type nt_export`, `--type lmdb_export`).
+
 **`IdmapBackupUploader`** (`idmap_backup`): backs up the identity map
 and sends it, then points `<dest>latest-<map>.json` at it. Optional
 `map` (default the `idmap_name` map) and `keep` (local copies kept,

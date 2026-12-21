@@ -1,0 +1,9 @@
+{
+  "name": "nt_export",
+  "type": "upload",
+  "uploaderClass": "lux_pipeline.process.base.uploader.FileUploader",
+  "dest": "s3://yale-lux-data/exports/{machine}/{date}/nt/",
+  "from": "nt_dir",
+  "include": ["*.nt.gz"],
+  "note": "The N-Triples exports in nt_dir: the discovery QLever's (lux export --type nt) and the reference graph's (lux export --type refs), for a QLever index built somewhere else. Not a build phase's output, so run it after the export: lux upload --type nt_export."
+}
