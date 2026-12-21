@@ -1,0 +1,8 @@
+{
+  "name": "update_export",
+  "type": "upload",
+  "uploaderClass": "lux_pipeline.process.base.uploader.UpdatePatchUploader",
+  "dest": "s3://yale-lux-data/exports/{machine}/updates/",
+  "after": "update",
+  "note": "An incremental update's patch files (lux update's export step, <exports_dir>/updates/): exactly the files its export.json names, each to its name here, the manifest last. lux update runs it after its export step; by hand: lux upload --type update_export --file <the update's prefix>. The files are named for the update, so one never overwrites another's."
+}

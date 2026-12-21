@@ -4,6 +4,9 @@
   "uploaderClass": "lux_pipeline.process.base.uploader.FileUploader",
   "dest": "s3://yale-lux-data/exports/{machine}/{date}/lmdb/",
   "from": "distribution_dir",
-  "include": ["*.lmdb/data.mdb"],
-  "note": "The distribution stores (lux export --format lmdb): each store's data.mdb under its <name>.lmdb/ directory; the lock file and a store still being built (<name>.lmdb.tmp/) are left behind. Run it after the export: lux upload --type lmdb_export."
+  "include": [
+    "*.lmdb/data.mdb"
+  ],
+  "note": "The distribution stores (lux export --format lmdb, a step of lux build's export phase): each store's data.mdb under its <name>.lmdb/ directory; the lock file and a store still being built (<name>.lmdb.tmp/) are left behind. Run after the export phase; by hand: lux upload --type lmdb_export.",
+  "after": "export"
 }
