@@ -834,7 +834,9 @@ name).
 
 `subs/uploads_cache/`: files to send off the machine, to S3. `lux
 upload` runs them; `lux build` runs those whose `after` names a phase
-when the phase is done. Credentials are always the machine's own.
+when the phase is done, and `lux update` the idmap backups after its
+identify step and those with `after: update` after its export step.
+Credentials are always the machine's own.
 
 | Key | Type | Meaning |
 |---|---|---|
@@ -842,7 +844,7 @@ when the phase is done. Credentials are always the machine's own.
 | `uploaderClass` | class | Which files go (default `lux_pipeline.process.base.uploader.FileUploader`). |
 | `dest` | string | Required. `s3://bucket/prefix/`. `{name}`, `{machine}` (the machine alias), `{host}`, `{date}` and `{token}` are filled in when the upload starts. |
 | `region` | string | The bucket's region, when the default cannot reach it. |
-| `after` | string | A `lux build` phase: run when it is done. |
+| `after` | string | A `lux build` phase: run when it is done; or `update`: `lux update` runs it after its export step (its patch files). |
 | `required` | bool | `true`: `lux build` refuses to start (without `--force`) when the machine cannot write to `dest` or what it uploads changed since it was last uploaded. |
 | `note` | string | What it is for. |
 | `disabled` | bool | Section 2. |
@@ -852,6 +854,24 @@ below `dest`. Required `from` (a directory setting: `exports_dir`,
 `nt_dir`, `distribution_dir`, ...); optional `path` (a directory below
 it), `include` and `exclude` (globs on the name or path). Hidden files
 and partial files are never sent.
+
+The records: `nt_export` (the N-Triples in `nt_dir`: the discovery
+QLever's `lux export --type nt` files and the reference graph's `--type
+refs`) and `lmdb_export` (the distribution stores' `data.mdb` under each
+`<name>.lmdb/` in `distribution_dir`), both to
+`s3://yale-lux-data/exports/{machine}/{date}/...` and both `after:
+export`: `lux build`'s export phase makes the four exports (MarkLogic,
+refs, N-Triples, LMDB) and then runs them (by hand: `lux upload --type
+nt_export`, `--type lmdb_export`).
+
+**`UpdatePatchUploader`** (`update_export`, `after: update`): an
+incremental update's patch files, exactly the files its
+`P/work/export.json` names, each to its name below `dest`
+(`s3://yale-lux-data/exports/{machine}/updates/`), the manifest last so
+a reader that sees it knows the rest arrived. `lux update` runs it after
+its export step; `lux upload --type update_export --file <the update's
+prefix>` sends one update's files again. A full build never sends the
+whole dataset through it, and an update never sends the whole dataset.
 
 **`IdmapBackupUploader`** (`idmap_backup`): backs up the identity map
 and sends it, then points `<dest>latest-<map>.json` at it. Optional
