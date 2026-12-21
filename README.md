@@ -1,6 +1,9 @@
 # pipeline-configs
 Openly available configurations for the data processing pipeline
 
+[docs/configuration.md](docs/configuration.md) explains how the pipeline reads
+this configuration, every kind of record and every key, and how to change it.
+
 ## This machine's settings
 
 The configuration is the same on every machine. What differs, the
