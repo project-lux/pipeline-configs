@@ -9,6 +9,7 @@
   "fetch": "https://www.wikidata.org/wiki/Special:EntityData/{identifier}.json",
   "merge_order": 50,
   "fetcherClass": "sources.wikidata.fetcher.WdFetcher",
+  "harvesterClass": "sources.wikidata.harvester.WikidataHarvester",
   "mapperClass": "sources.wikidata.mapper.WdMapper",
   "loaderClass": "sources.wikidata.loader.WdLoader",
   "reconcilerClass": "sources.wikidata.reconciler.WdReconciler",

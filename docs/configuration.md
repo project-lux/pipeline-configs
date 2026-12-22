@@ -423,7 +423,7 @@ Each is a class path (section 2). Leaving a key out uses the default;
 | `loaderClass` | `process.base.loader.Loader` | Dump files → datacache (`lux load`). |
 | `downloaderClass` | `process.base.downloader.BaseDownloader` | Dump files from the web (`lux download`). `null`: none. |
 | `fetcherClass` | `process.base.fetcher.Fetcher` | One record from the web. Built only when `fetch` is set (below). |
-| `harvesterClass` | internal: `process.base.harvester.ASHarvester`; others: none | Reads change feeds (`lux harvest`). |
+| `harvesterClass` | internal: `process.base.harvester.ASHarvester`; others: none | Reads change feeds (`lux harvest`). `sources.wikidata.harvester.WikidataHarvester` needs no feed: it brings the items the last build used up to date. |
 | `harvestProtocolClass` | | How the harvester reads pages (`sources.getty.harvester.GettyProtocol`). |
 | `acquirerClass` | `process.base.acquirer.Acquirer` | Gets a record: from the caches, fetching and mapping as needed. `null` on results records. |
 | `reconcilerClass` | none | The source's reconciler: finds the source's records for names and identifiers in other records. |
