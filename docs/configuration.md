@@ -306,6 +306,8 @@ Cache keys:
 | `dbname` | string | Postgres database. `LUX_PG_DBNAME`. |
 | `overwrite` | bool | Whether a write replaces a record already there. |
 | `cursor_size` | int | Rows a server-side cursor fetches at a time. |
+| `deadlock_retries` | int | How many times a statement is tried when Postgres makes it a deadlock's victim (default 5). Here it is every Postgres cache's and map's; a map's record can have its own. |
+| `deadlock_backoff` | number | Seconds waited after the first deadlock, longer after each (default 0.05). As above. |
 | `base_dir` | path | Filesystem caches: the directory they live under. |
 | `json_format` | any | Filesystem caches: how JSON is written: `"compact"`, `"normalized"` (2-space indent) or ujson options. |
 | `json_schema` | object or path | Filesystem caches: a JSON Schema every record written is checked against. |
@@ -544,6 +546,12 @@ caches.
 | `masterMap` | string | A subsidiary idmap: the map it is a partial view of. |
 | `prefix_map_out` | object | Short prefix → namespace for the keys the map stores (`"yuid": "https://lux.collections.yale.edu/data/"`). |
 | `base_dir` | path | Filesystem maps: the directory of the map's file. |
+| `memoryCacheSize` | int | Postgres idmap: lookups a worker keeps in memory (default 200000). |
+| `asyncCommit` | bool | Reference queues: whether to commit without waiting for the disk (default true: they are rebuilt every build). |
+| `copyUpdateToken` | bool | A subsidiary idmap: whether a YUID copied from the master is registered under this build's token (default true). |
+| `logChanges` | bool | A subsidiary idmap: whether to keep the `<table>_changes` audit trail (default true). |
+| `pgHost`, `pgPort`, `pgUser`, `pgDbname` | | Postgres maps: where the map is, when not with the caches (the cache defaults, section 6). |
+| `deadlock_retries`, `deadlock_backoff` | int, number | Postgres maps: as in the cache defaults, for this map alone. |
 | `disabled` | bool | Section 2. |
 
 ---
