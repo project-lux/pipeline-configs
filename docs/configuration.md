@@ -203,6 +203,7 @@ defaults:
 | `LUX_MAX_WORKERS` | `max_workers` | Default worker count. Default: the CPUs less three. |
 | `LUX_IDMAP_NAME` | `idmap_name` | The map record that is the identity map. |
 | `LUX_MACHINE_ALIAS` | `machine_alias` | The machine's short name: an upload's `{machine}`. |
+| `LUX_CANONICAL_IDMAP` | (environment only) | On the production machine only: the idmap LUX is published from, which `lux wikidata-ids` needs. |
 | `LUX_AWS_PROFILE` | `aws_profile` | The `~/.aws` profile for S3. |
 | `LUX_GOOGLE_SHEET_ID` | `google_sheet_id` | The curators' sheet (secret: never here). |
 | `LUX_GOOGLE_SERVICE_ACCOUNT` | `google_service_account` | The service account key file that reads it. |
