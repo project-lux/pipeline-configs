@@ -1,0 +1,27 @@
+{
+  "name": "japansh",
+  "type": "external",
+  "namespace": "http://id.ndl.go.jp/auth/ndlsh/",
+  "matches": [
+    "id.ndl.go.jp/auth/ndlsh/"
+  ],
+  "fetch": "https://id.ndl.go.jp/auth/ndlsh/{identifier}.json",
+  "wikidata_property": [
+    "P349"
+  ],
+  "merge_order": 32,
+  "fetcherClass": "sources.japan.fetcher.JapanShFetcher",
+  "mapperClass": "sources.japan.mapper.JapanShMapper",
+  "loaderClass": "sources.japan.loader.JapanShLoader",
+  "totalRecords": 20146,
+  "dumps_dir": "japansh",
+  "input_files": {
+    "records": [
+      {
+        "url": "https://id.ndl.go.jp/auth/data/download/ndlsh-rdf.zip",
+        "path": "ndlsh-rdf.zip",
+        "type": "zip/ndlrdf/raw"
+      }
+    ]
+  }
+}

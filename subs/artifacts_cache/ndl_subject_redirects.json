@@ -1,0 +1,17 @@
+{
+  "name": "ndl_subject_redirects",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.ndl.SubjectRedirects",
+  "files": [
+    "ndl_subject_redirects.csv"
+  ],
+  "sources": [
+    "japansh"
+  ],
+  "subjects": "japansh",
+  "names": "http://id.ndl.go.jp/auth/ndlna/",
+  "note": "NDL subject headings by the name authority URI Wikidata's P349 gives them (data-pipeline issue 12): each id in the japansh datacache, ndlna/<id> -> ndlsh/<id>",
+  "maxAgeDays": null,
+  "errorAgeDays": null,
+  "maxShrink": 0.5
+}

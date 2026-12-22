@@ -739,6 +739,17 @@ from: a path relative to `data_dir`, an absolute path, or
 Without `from`, `<data_dir>/<file>`. A source file changed since the
 copy makes the artifact stale.
 
+**`lux_pipeline.artifacts.ndl.SubjectRedirects`**
+(`ndl_subject_redirects`): Japan's (NDL's) subject headings, each
+`ndlna` URI Wikidata's P349 gives one replaced by its `ndlsh` URI; a
+member of `entity_judgments`. `sources` japansh, which must be loaded
+before it can be made.
+
+| Key | Default | Meaning |
+|---|---|---|
+| `subjects` | `japansh` | The subject headings source. |
+| `names` | `http://id.ndl.go.jp/auth/ndlna/` | The namespace the subjects are wrongly named in. |
+
 **`lux_pipeline.artifacts.periods.PeriodsByName`** (`periods_by_name`):
 the library's and LCSH's period records keyed by the span their names
 say (`1800-1900` = `19th century`): a table for the

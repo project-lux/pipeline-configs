@@ -9,6 +9,7 @@
     "getty_replacement_uris",
     "type_overrides",
     "unidentified_people_ulan",
+    "ndl_subject_redirects",
     "google_sheets"
   ],
   "maxAgeDays": null,
