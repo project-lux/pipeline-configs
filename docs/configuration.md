@@ -686,7 +686,8 @@ a member of `entity_judgments`.
 | `lcVocabularies` | `["languages"]` | LC vocabularies whose ids are languages. |
 | `timeout` | 300 | Seconds. |
 
-**`lux_pipeline.artifacts.pairs.SparqlPairs`** (`wikidata_differents`):
+**`lux_pipeline.artifacts.pairs.SparqlPairs`** (`wikidata_differents`,
+`wikidata_merged`):
 pairs a SPARQL endpoint gives, one file per query; a member of `pairs`.
 
 | Key | Meaning |
