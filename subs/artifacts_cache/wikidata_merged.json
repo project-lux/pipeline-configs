@@ -1,0 +1,18 @@
+{
+  "name": "wikidata_merged",
+  "type": "artifact",
+  "generatorClass": "lux_pipeline.artifacts.pairs.SparqlPairs",
+  "relation": "sameAs",
+  "files": [
+    "sameAs/wikidata_merged.csv"
+  ],
+  "queries": {
+    "sameAs/wikidata_merged.csv": "PREFIX owl: <http://www.w3.org/2002/07/owl#> SELECT ?from ?to WHERE { ?from owl:sameAs ?to . FILTER(STRSTARTS(STR(?from), \"http://www.wikidata.org/entity/Q\") && STRSTARTS(STR(?to), \"http://www.wikidata.org/entity/Q\")) }"
+  },
+  "note": "Every item merged into another on Wikidata (a redirect, owl:sameAs), about 5 million: the dump leaves the merged item out and does not say where it went, and one merged since the dump is still in our copy as its own record",
+  "endpoint": "https://query-next.wikidata.org/sparql",
+  "timeout": 600,
+  "maxAgeDays": 7,
+  "errorAgeDays": 365,
+  "maxShrink": 0.5
+}
