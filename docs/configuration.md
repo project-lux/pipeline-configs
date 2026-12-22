@@ -688,13 +688,13 @@ a member of `entity_judgments`.
 | `timeout` | 300 | Seconds. |
 
 **`lux_pipeline.artifacts.wikidata.BotEdits`** (`wikidata_lux_id_edits`):
-an account's edits to one property on Wikidata, for the `wikidata_ids`
+a bot's edits to one property on Wikidata, for the `wikidata_ids`
 upload. No build reads it, so it is disabled here and switched on with a
 local override on the production machine.
 
 | Key | Default | Meaning |
 |---|---|---|
-| `user` | required | The account. |
+| `users` | required | Every account it has run as. |
 | `property` | required | The property, `P...`. |
 | `perMinute` | 10 | Requests a minute: Wikidata allows 10 to a client that gives no contact, 200 to one that does. |
 | `userAgent` | the pipeline's, with no contact | Who the requests say they are from. An address or a URL in it is a contact. |
