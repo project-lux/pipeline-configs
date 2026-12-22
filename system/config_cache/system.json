@@ -7,8 +7,7 @@
   "idmap_name": "idmap",
   "subconfigs": [
     "sources",
-    "maps",
-    "mls"
+    "maps"
   ],
   "internal_uri": "https://lux.collections.yale.edu/data/",
   "do_not_reidentify": [

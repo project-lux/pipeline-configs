@@ -31,12 +31,11 @@ against it, and the tables here follow it.
 8. [Sub-config stores (`config` records)](#8-sub-config-stores-config-records)
 9. [Sources (`internal`, `external`, `results`)](#9-sources-internal-external-results)
 10. [Maps (`map`)](#10-maps-map)
-11. [MarkLogic stores (`marklogic`)](#11-marklogic-stores-marklogic)
-12. [Artifacts (`artifact`)](#12-artifacts-artifact)
-13. [Rules (`rule`)](#13-rules-rule)
-14. [Uploads (`upload`)](#14-uploads-upload)
-15. [What `lux config check` checks](#15-what-lux-config-check-checks)
-16. [Recipes](#16-recipes)
+11. [Artifacts (`artifact`)](#11-artifacts-artifact)
+12. [Rules (`rule`)](#12-rules-rule)
+13. [Uploads (`upload`)](#13-uploads-upload)
+14. [What `lux config check` checks](#14-what-lux-config-check-checks)
+15. [Recipes](#15-recipes)
 
 ---
 
@@ -47,17 +46,15 @@ system/                       the configuration directory (LUX_BASEPATH points h
   config_cache/
     system.json               settings for the whole pipeline (section 5)
     default_cache.json        defaults for every cache: the Postgres connection (section 6)
-    default_ml.json           defaults for every MarkLogic store
     globals.json              names the code uses for AAT / Wikidata concepts (section 7)
-    sources.json, maps.json, mls.json, artifacts.json, rules.json, uploads.json
+    sources.json, maps.json, artifacts.json, rules.json, uploads.json
                               "config" records: one per sub-config store below (section 8)
 subs/                         the sub-config stores
   sources_cache/<name>.json   sources: internal, external, results (section 9)
   maps_cache/<name>.json      maps: the identity map, reference queues, network map (section 10)
-  mls_cache/<name>.json       MarkLogic stores (section 11)
-  artifacts_cache/<name>.json artifacts (section 12)
-  rules_cache/<name>.json     record rules (section 13)
-  uploads_cache/<name>.json   uploads (section 14)
+  artifacts_cache/<name>.json artifacts (section 11)
+  rules_cache/<name>.json     record rules (section 12)
+  uploads_cache/<name>.json   uploads (section 13)
 ```
 
 Every file is one **record**: a JSON object with a `type`. The file's
@@ -84,7 +81,7 @@ Until 2026-12-02 there was a `configs/` level above `system/` and
    those a machine setting already gave.
 4. **Every other record of `system/config_cache/`**, in key order.
 5. **The sub-config stores**, one `config` record each, in order of
-   their keys: `artifacts`, `maps`, `mls`, `rules`, `sources`,
+   their keys: `artifacts`, `maps`, `rules`, `sources`,
    `uploads`. A store may hold `config` records of its own; those
    stores are read afterwards.
 6. **Postgres machine settings** (`LUX_PG_*`) are laid over the cache
@@ -97,16 +94,15 @@ Each record is filed by its `type`:
 | `type` | What it is | Section |
 |---|---|---|
 | `system` (or `base`) | Settings for the whole pipeline. One only. | 5 |
-| `default` | Defaults for every cache, map or MarkLogic store. | 6 |
+| `default` | Defaults for every cache or map. | 6 |
 | `caches` | Legacy form of the cache defaults, used only when there is no `default` record named `cache`. | 6 |
 | `globals` | Concept names the code uses. | 7 |
 | `config` | A sub-config store: another directory of records. | 8 |
 | `internal`, `external`, `results` | A source. | 9 |
 | `map` | A map store. | 10 |
-| `marklogic` | A MarkLogic store. | 11 |
-| `artifact` | An artifact: a file a build reads that a generator makes or a download fetches. | 12 |
-| `rule` | A record rule applied while records are mapped. | 13 |
-| `upload` | Files to send off the machine. | 14 |
+| `artifact` | An artifact: a file a build reads that a generator makes or a download fetches. | 11 |
+| `rule` | A record rule applied while records are mapped. | 12 |
+| `upload` | Files to send off the machine. | 13 |
 
 ### One key, one record
 
@@ -119,7 +115,7 @@ warns when a record replaces one in an earlier store.
 
 ### Disabled records
 
-A source, map, MarkLogic store, `config` record, artifact, rule or
+A source, map, `config` record, artifact, rule or
 upload with `"disabled": true` is read but treated as not there:
 nothing builds it, nothing lists it as configured, and a compiled store
 is made without it. `lux config list --disabled` lists them. Other
@@ -153,7 +149,7 @@ as this machine reads it.
 
 ### Defaults under records
 
-When a cache, map or MarkLogic store is built, the matching `default`
+When a cache or map is built, the matching `default`
 record fills in every key its own record does not have. A source's
 record keys win, so a source could name its own Postgres database, for
 example.
@@ -230,7 +226,7 @@ lux config new wd2 --type external   # a template to fill in
 ```
 
 `lux config` writes records as normalized JSON (two-space indent, `/`
-unescaped), checks them before writing (section 15), and refuses while a
+unescaped), checks them before writing (section 14), and refuses while a
 build is running (`--force` overrides). Problems starting `warning:` do
 not stop a write. See
 [cli.md](https://github.com/project-lux/data-pipeline/blob/main/docs/cli.md#lux-config).
@@ -298,8 +294,6 @@ store's own record does not set. `name` says which stores:
 - **`cache`** (`default_cache.json`): every cache, including each
   source's datacache and recordcache and the Postgres maps.
 - **`map`**: every map.
-- **`ml`** or **`marklogic`** (`default_ml.json`): every MarkLogic
-  store.
 
 Cache keys:
 
@@ -316,8 +310,6 @@ Cache keys:
 | `json_format` | any | Filesystem caches: how JSON is written: `"compact"`, `"normalized"` (2-space indent) or ujson options. |
 | `json_schema` | object or path | Filesystem caches: a JSON Schema every record written is checked against. |
 | `connect`, `change_types`, `refresh_delta`, `export_path` | | Not read. |
-
-`default_ml.json` gives `storeClass` and `database` (section 11).
 
 A `"type": "caches"` record is the older form of the cache defaults.
 It is used only when there is no `default` record named `cache`.
@@ -539,7 +531,7 @@ caches.
 
 | Map | Class | What it is |
 |---|---|---|
-| `idmap` | `storage.idmap.postgres.IdMap` | The identity map: every record URI → its YUID. The system record's `idmap_name` names it. Its loss changes every published URI: it is backed up after every identify (`idmap_backup`, section 14). |
+| `idmap` | `storage.idmap.postgres.IdMap` | The identity map: every record URI → its YUID. The system record's `idmap_name` names it. Its loss changes every published URI: it is backed up after every identify (`idmap_backup`, section 13). |
 | `all_refs`, `done_refs` | `storage.idmap.postgres.ReferenceMap` | The reference queues reconcile fills and write-refs empties. |
 | `networkmap` | `storage.idmap.postgres.NetworkOperationMap` | Fetches that failed, so they are not tried again. |
 
@@ -552,32 +544,11 @@ caches.
 | `masterMap` | string | A subsidiary idmap: the map it is a partial view of. |
 | `prefix_map_out` | object | Short prefix → namespace for the keys the map stores (`"yuid": "https://lux.collections.yale.edu/data/"`). |
 | `base_dir` | path | Filesystem maps: the directory of the map's file. |
-| `host`, `port`, `db`, `maxItems` | | Redis maps (no longer used by the live configuration). |
 | `disabled` | bool | Section 2. |
 
 ---
 
-## 11. MarkLogic stores (`marklogic`)
-
-`subs/mls_cache/`: MarkLogic servers. `default_ml.json` gives every one
-its `storeClass` (`storage.marklogic.rest.MarkLogicStore`) and
-`database` (`lux-content`).
-
-| Key | Type | Meaning |
-|---|---|---|
-| `name` | string | Required, unique. |
-| `rest`, `search`, `sparql` | URL | Required. The REST documents, search and SPARQL endpoints. |
-| `auth` | object | Required. `{"type": "HTTPDigestAuth", "user": ..., "password": ...}`. Leave the password empty in this public repository. |
-| `storeClass` | class | The store (default from `default_ml.json`). |
-| `database` | string | The content database (default `lux-content`). |
-| `verify_ssl` | bool | Whether to verify TLS certificates (default true). |
-| `apps` | string | Read by the store. |
-| `xquery` | URL | Not read. |
-| `disabled` | bool | Section 2. |
-
----
-
-## 12. Artifacts (`artifact`)
+## 11. Artifacts (`artifact`)
 
 `subs/artifacts_cache/`: files a build reads that the pipeline makes
 (a generator), downloads, or copies in, each recorded in a manifest with
@@ -819,12 +790,12 @@ with the rest.
 |---|---|---|---|
 | `entity_judgments` | `entity_judgments.EntityJudgments` | Judgments on URIs: replace by another URI, drop (`id: null`), or change class. Chains are followed. | Every mapper, as records are mapped. |
 | `record_fixes` | `record_fixes.RecordFixes` | Edits to particular records (`DELETE`, `UPDATE`, `APPEND`, `UNLINK` by path). | Every mapper, last; the merged mapper by YUID. |
-| `rule_tables` | `rule_tables.RuleTables` | `(table, key, value)` rows for the rules (section 13). A later member wins a key. | The rules. |
+| `rule_tables` | `rule_tables.RuleTables` | `(table, key, value)` rows for the rules (section 12). A later member wins a key. | The rules. |
 | `pairs` | `pairs.Pairs` | Same-as and different-from pairs. Different-from wins over same-as. | The merged reconciler, identify, every mapper. |
 
 ---
 
-## 13. Rules (`rule`)
+## 12. Rules (`rule`)
 
 `subs/rules_cache/`: changes applied to records as they are mapped,
 after the entity judgments and before the record fixes. Each reads a
@@ -857,7 +828,7 @@ name).
 
 ---
 
-## 14. Uploads (`upload`)
+## 13. Uploads (`upload`)
 
 `subs/uploads_cache/`: files to send off the machine, to S3. `lux
 upload` runs them; `lux build` runs those whose `after` names a phase
@@ -915,14 +886,14 @@ refuses to start when no upload backs up the idmap.
 
 ---
 
-## 15. What `lux config check` checks
+## 14. What `lux config check` checks
 
 For each record:
 
 - **The schema**: its `type` is known; the keys its type requires are
   there and filled in; every catalogued key has the right type.
 - **Names**: a source's, artifact's, rule's or upload's `name` equals its
-  key; map and MarkLogic names are unique; source and map names (and
+  key; map names are unique; source and map names (and
   `tableName`) are valid Postgres table names. A key is used by one kind
   of record only.
 - **Classes**: every `*Class` value imports; a pre-rename path is a
@@ -951,7 +922,7 @@ Problems starting `warning:` do not stop `lux config` writing a record.
 
 ---
 
-## 16. Recipes
+## 15. Recipes
 
 **Add an external source.**
 
