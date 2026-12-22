@@ -6,12 +6,15 @@
     "wikidata_lux_id_edits.tsv.gz"
   ],
   "disabled": true,
-  "user": "YaleLuxBot",
+  "users": [
+    "YaleLuxBot",
+    "Kkdavis14"
+  ],
   "property": "P13591",
   "userAgent": "lux-pipeline (https://github.com/project-lux/data-pipeline)",
   "perMinute": 180,
   "maxAgeDays": null,
   "errorAgeDays": null,
   "maxShrink": 0.5,
-  "note": "Every edit YaleLuxBot has made to the Yale LUX IDs on Wikidata, for lux upload --type wikidata_ids: no build reads it, so it is on only on the production machine (lux config set wikidata_lux_id_edits disabled false --local). The first make reads 1.2 million edits; later ones only what is new. data-pipeline docs/wikidata-ids.md."
+  "note": "Every edit the bot has made to the Yale LUX IDs on Wikidata, as YaleLuxBot and, on 2 and 3 June 2025 before its approval, as its operator's own account, for lux upload --type wikidata_ids: no build reads it, so it is on only on the production machine (lux config set wikidata_lux_id_edits disabled false --local). The first make reads 1.2 million edits; later ones only what is new. data-pipeline docs/wikidata-ids.md."
 }
