@@ -19,6 +19,7 @@
   },
   "totalRecords": 112337863,
   "dumps_dir": "wikidata",
-  "remoteDumpFile": "https://dumps.wikimedia.org/wikidatawiki/entities/latest-all.json.gz",
+  "remoteDumpFile": "https://dumps.wikimedia.your.org/wikidatawiki/entities/latest-all.json.gz",
+  "download_connections": 3,
   "dumpFilePath": "wikidata/latest-all.json.gz"
 }

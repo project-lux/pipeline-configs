@@ -456,6 +456,7 @@ the files on disk.
 |---|---|---|
 | `input_files` | object | Dump files by load type (`records`, `export`): a list of `{url, path, type, slice, identifier, include, checksum, decompress}`. `path` is relative to the source's `dumps_dir`; `type` is the loader-DSL format (`tar.gz/json`, `lines.gz/tabjson`); `slice: "files"` gives each file to one worker; `decompress` (`bz2`, `gz`) saves the file decompressed. |
 | `remoteDumpFile`, `dumpFilePath` | URL, path | The older one-file form: where the dump is downloaded from, and where it is saved (relative to `dumps_dir`). |
+| `download_connections` | int | Connections to fetch each big file over (default 1, at most 8), a piece on each, where the server gives byte ranges. No more than the server allows: Wikimedia's own limit is 3, and we keep to that on its mirrors. |
 | `dumpFileType` | string | The older form's format, e.g. `tar.gz/json`. |
 | `dumps_dir` | path | The source's own directory under `dumps_dir`. |
 | `rsync` | any | Copy the dump with rsync instead: a source (`rsync://host/module/path/`, `host::module/path`) or `{source, path, include, exclude, options, delete, type}`, or a list. |
@@ -623,6 +624,7 @@ Download keys (for a downloaded artifact):
 | `remoteDumpFile`, `dumpFilePath` | One URL and where it is saved (one of `files`). |
 | `downloaderClass` | A source downloader that finds the URL behind a splash page. Naming one makes the record a download. |
 | `download_verify_ssl` | Verify the download's TLS certificate (default true). |
+| `download_connections` | Connections to fetch each big file over (default 1). |
 | `rsync`, `s3` | As for sources (`rsync` and `s3` downloads of artifacts are refused for now). |
 
 ### Stale: warning or error
