@@ -687,6 +687,18 @@ a member of `entity_judgments`.
 | `lcVocabularies` | `["languages"]` | LC vocabularies whose ids are languages. |
 | `timeout` | 300 | Seconds. |
 
+**`lux_pipeline.artifacts.wikidata.BotEdits`** (`wikidata_lux_id_edits`):
+an account's edits to one property on Wikidata, for the `wikidata_ids`
+upload. No build reads it, so it is disabled here and switched on with a
+local override on the production machine.
+
+| Key | Default | Meaning |
+|---|---|---|
+| `user` | required | The account. |
+| `property` | required | The property, `P...`. |
+| `perMinute` | 10 | Requests a minute: Wikidata allows 10 to a client that gives no contact, 200 to one that does. |
+| `userAgent` | the pipeline's, with no contact | Who the requests say they are from. An address or a URL in it is a contact. |
+
 **`lux_pipeline.artifacts.pairs.SparqlPairs`** (`wikidata_differents`,
 `wikidata_merged`):
 pairs a SPARQL endpoint gives, one file per query; a member of `pairs`.
@@ -891,6 +903,7 @@ should be, for a person to check. It sends nothing, `lux upload --all`
 and `lux build` leave it out, and it runs only where `LUX_CANONICAL_IDMAP`
 is set. Its `dest` is `https://www.wikidata.org/`; `maxChange` (0.25) is the
 share of the IDs there a plan may replace or remove before it is refused.
+It reads the `wikidata_lux_id_edits` artifact (`edits` names another).
 
 **`IdmapBackupUploader`** (`idmap_backup`): backs up the identity map
 and sends it, then points `<dest>latest-<map>.json` at it. Optional
