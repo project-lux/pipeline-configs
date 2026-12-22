@@ -203,7 +203,7 @@ defaults:
 | `LUX_MAX_WORKERS` | `max_workers` | Default worker count. Default: the CPUs less three. |
 | `LUX_IDMAP_NAME` | `idmap_name` | The map record that is the identity map. |
 | `LUX_MACHINE_ALIAS` | `machine_alias` | The machine's short name: an upload's `{machine}`. |
-| `LUX_CANONICAL_IDMAP` | (environment only) | On the production machine only: the idmap LUX is published from, which `lux wikidata-ids` needs. |
+| `LUX_CANONICAL_IDMAP` | (environment only) | On the production machine only: the idmap LUX is published from, which `lux upload --type wikidata_ids` needs. |
 | `LUX_AWS_PROFILE` | `aws_profile` | The `~/.aws` profile for S3. |
 | `LUX_GOOGLE_SHEET_ID` | `google_sheet_id` | The curators' sheet (secret: never here). |
 | `LUX_GOOGLE_SERVICE_ACCOUNT` | `google_service_account` | The service account key file that reads it. |
@@ -873,6 +873,12 @@ a reader that sees it knows the rest arrived. `lux update` runs it after
 its export step; `lux upload --type update_export --file <the update's
 prefix>` sends one update's files again. A full build never sends the
 whole dataset through it, and an update never sends the whole dataset.
+
+**`LuxIdUploader`** (`wikidata_ids`): plans what Wikidata's Yale LUX IDs
+should be, for a person to check. It sends nothing, `lux upload --all`
+and `lux build` leave it out, and it runs only where `LUX_CANONICAL_IDMAP`
+is set. Its `dest` is `https://www.wikidata.org/`; `maxChange` (0.25) is the
+share of the IDs there a plan may replace or remove before it is refused.
 
 **`IdmapBackupUploader`** (`idmap_backup`): backs up the identity map
 and sends it, then points `<dest>latest-<map>.json` at it. Optional

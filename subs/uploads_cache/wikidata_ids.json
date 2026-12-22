@@ -1,0 +1,8 @@
+{
+  "name": "wikidata_ids",
+  "type": "upload",
+  "uploaderClass": "lux_pipeline.sources.wikidata.uploader.LuxIdUploader",
+  "dest": "https://www.wikidata.org/",
+  "maxChange": 0.25,
+  "note": "The Yale LUX IDs (P13591) Wikidata's items should carry, planned after a build on the production machine only (LUX_CANONICAL_IDMAP): lux upload --type wikidata_ids. It writes a plan for a person to check and sends nothing. data-pipeline docs/wikidata-ids.md."
+}
