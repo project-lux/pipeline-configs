@@ -25,5 +25,22 @@
   "mapperClass": "sources.yale.library.mapper.YulMapper",
   "loaderClass": "sources.yale.library.loader.YulLoader",
   "harvesterClass": "process.base.harvester.ASHarvester",
-  "downloaderClass": "sources.yale.library.downloader.S3Downloader"
+  "s3": [
+    {
+      "source": "s3://lux-prod/yul-ils-????-??-??/",
+      "path": "yul",
+      "include": ["lux-data-yul-ils-*.jsonl.gz"],
+      "skipPrefixes": ["yul-ils-2026-10-05"],
+      "delete": true,
+      "profile": "ils"
+    },
+    {
+      "source": "s3://lux-prod/yul-aspace-????-??-??/",
+      "path": "yul",
+      "include": ["lux-data-yul-aspace-*.jsonl.gz"],
+      "skipPrefixes": ["yul-aspace-2026-10-05"],
+      "delete": true,
+      "profile": "ils"
+    }
+  ]
 }
