@@ -13,6 +13,7 @@
   "fetcherClass": "sources.japan.fetcher.JapanFetcher",
   "mapperClass": "sources.japan.mapper.JapanMapper",
   "loaderClass": "sources.japan.loader.JapanLoader",
+  "harvesterClass": "sources.japan.harvester.JapanHarvester",
   "totalRecords": 1331471,
   "dumps_dir": "japan",
   "input_files": {
