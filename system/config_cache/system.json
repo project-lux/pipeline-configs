@@ -64,12 +64,12 @@
     "www.gbif.org",
     "orcid.org",
     "viaf.org/viaf/",
-    "id.ndl.go.jp/auth/ndlna/",
     "creativecommons.org",
     "rightsstatements.org"
   ],
   "external_uri_rewrites": {
     "http://isni-url.oclc.nl/isni/": "http://isni.org/isni/",
+    "https://isni.org/isni/": "http://isni.org/isni/",
     "http://orcid.org/": "https://orcid.org/",
     "https://viaf.org/viaf/": "http://viaf.org/viaf/",
     "https://id.ndl.go.jp/auth/": "http://id.ndl.go.jp/auth/"

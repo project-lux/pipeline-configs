@@ -1,0 +1,26 @@
+{
+  "name": "japan",
+  "type": "external",
+  "namespace": "http://id.ndl.go.jp/auth/ndlna/",
+  "matches": [
+    "id.ndl.go.jp/auth/ndlna/"
+  ],
+  "fetch": "https://id.ndl.go.jp/auth/ndlna/{identifier}.json",
+  "wikidata_property": [
+    "P349"
+  ],
+  "merge_order": 33,
+  "fetcherClass": "sources.japan.fetcher.JapanFetcher",
+  "mapperClass": "sources.japan.mapper.JapanMapper",
+  "loaderClass": "sources.japan.loader.JapanLoader",
+  "totalRecords": 1331471,
+  "dumps_dir": "japan",
+  "input_files": {
+    "records": [
+      {
+        "path": "jma_all_20261216.zip",
+        "type": "zip/marc/raw"
+      }
+    ]
+  }
+}
