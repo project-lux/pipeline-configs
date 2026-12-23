@@ -19,6 +19,7 @@
     "reconcile_id": {}
   },
   "dumpFilePath": "viaf/viaf-clusters.xml.gz",
+  "dumpFileType": "lines.gz/tabtext",
   "dumps_dir": "viaf",
   "downloaderClass": "sources.oclc.downloader.ViafDownloader",
   "downloadMdUrl": "https://viaf.org/api/download/files",
