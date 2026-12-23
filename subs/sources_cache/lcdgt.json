@@ -13,5 +13,6 @@
   "totalRecords": 2571,
   "dumps_dir": "lcdgt",
   "remoteDumpFile": "http://id.loc.gov/download/authorities/demographicTerms.madsrdf.jsonld.gz",
-  "dumpFilePath": "lcdgt/demographicTerms.madsrdf.jsonld.gz"
+  "dumpFilePath": "lcdgt/demographicTerms.madsrdf.jsonld.gz",
+  "dumpFileType": "lines.gz/json"
 }

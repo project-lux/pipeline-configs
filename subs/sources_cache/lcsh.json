@@ -16,6 +16,7 @@
   "indexLoaderClass": "sources.lc.index_loader.LCIndexLoader",
   "reconcilerClass": "sources.lc.reconciler.LcshReconciler",
   "dumpFilePath": "lcsh/subjects.madsrdf.jsonld.gz",
+  "dumpFileType": "lines.gz/json",
   "externalLinksPath": "lcsh/external_links.nt",
   "totalRecords": 476145,
   "dumps_dir": "lcsh",
@@ -25,7 +26,7 @@
   },
   "remoteDumpFile": "https://lds-downloads.s3.amazonaws.com/authorities/subjects.madsrdf.jsonld.gz",
   "input_files": {
-    "records": [
+    "links": [
       {
         "url": "https://id.loc.gov/download/externallinks.nt.zip",
         "path": "external_links.nt.zip"
