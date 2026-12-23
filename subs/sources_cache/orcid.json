@@ -16,5 +16,6 @@
   "dumps_dir": "orcid",
   "downloadMdUrl": "https://api.figshare.com/v2/articles/34697766",
   "shards": 24,
-  "dumpFilePath": "orcid/orcid.tgz"
+  "dumpFilePath": "orcid/orcid.tgz",
+  "dumpFileType": "tar.gz/other"
 }
