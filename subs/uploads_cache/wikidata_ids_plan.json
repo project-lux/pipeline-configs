@@ -1,0 +1,11 @@
+{
+  "name": "wikidata_ids_plan",
+  "type": "upload",
+  "uploaderClass": "lux_pipeline.sources.wikidata.uploader.LuxIdPlanner",
+  "dest": "s3://yale-lux-data/wikidata/{machine}/",
+  "after": "update",
+  "maxChange": 0.25,
+  "keep": 7,
+  "disabled": true,
+  "note": "The plan of the Yale LUX IDs (P13591) Wikidata's items should carry, made after each lux update on the production machine only (LUX_CANONICAL_IDMAP; there: lux config set wikidata_ids_plan disabled false --local) and published below dest with latest-plan.json for wikidata_ids to send. data-pipeline docs/wikidata-ids.md."
+}
