@@ -21,5 +21,6 @@
   "dumps_dir": "wikidata",
   "remoteDumpFile": "https://dumps.wikimedia.your.org/wikidatawiki/entities/latest-all.json.gz",
   "download_connections": 3,
-  "dumpFilePath": "wikidata/latest-all.json.gz"
+  "dumpFilePath": "wikidata/latest-all.json.gz",
+  "dumpFileType": "arraylines.gz/json"
 }
