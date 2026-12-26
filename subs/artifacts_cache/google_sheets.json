@@ -11,5 +11,6 @@
   ],
   "maxAgeDays": 30,
   "errorAgeDays": 365,
-  "maxShrink": 0.5
+  "maxShrink": 0.5,
+  "maxGrowth": 0.25
 }
