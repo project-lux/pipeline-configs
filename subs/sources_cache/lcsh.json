@@ -5,7 +5,7 @@
   "matches": [
     "id.loc.gov/authorities/subjects/"
   ],
-  "fetch": "http://id.loc.gov/authorities/subjects/{identifier}.json",
+  "fetch": "https://id.loc.gov/authorities/subjects/{identifier}.json",
   "wikidata_property": [
     "P244"
   ],
