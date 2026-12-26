@@ -9,11 +9,12 @@
   ],
   "valueSchema": null,
   "processorClass": "lux_pipeline.artifacts.ai_links.Links",
-  "minConfidence": null,
+  "minConfidence": 0.75,
   "files": [
     "ai_links.lmdb"
   ],
   "maxAgeDays": 365,
   "errorAgeDays": null,
-  "maxShrink": 0.5
+  "maxShrink": 0.5,
+  "maxGrowth": 0.5
 }
