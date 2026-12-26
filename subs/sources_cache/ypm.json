@@ -15,6 +15,7 @@
   "activitystreams_cache_source": "activitystreams",
   "merge_order": 3,
   "portal": true,
+  "trust_place_hierarchy": true,
   "mapperClass": "sources.yale.ypm.mapper.YpmMapper",
   "harvesterClass": "process.base.harvester.ASHarvester",
   "loaderClass": "sources.yale.ypm.loader.YpmLoader",
