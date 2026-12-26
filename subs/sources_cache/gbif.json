@@ -7,7 +7,7 @@
     "wikidata_property": ["P846"],
     "merge_order": 41,
     
-    "fetcherClass": "process.base.fetcher.Fetcher",
+    "fetcherClass": "sources.gbif.fetcher.GBIFFetcher",
     "mapperClass": "sources.gbif.mapper.GbifMapper",
 
     "dumps_dir": "gbif",
